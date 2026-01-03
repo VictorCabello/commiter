@@ -1,0 +1,21 @@
+[project]
+name = "commiter"
+version = "0.1.0"
+description = "AI-powered git commit message generator"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "langchain",
+    "langchain-ollama",
+    "langgraph",
+]
+
+[project.scripts]
+commiter-cli = "cli:main"
+
+[tool.setuptools]
+py-modules = ["commiter", "cli"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
